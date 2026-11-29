@@ -13,7 +13,7 @@ server with ID `packages` to `~/.m2/settings.xml`, using your GitHub username
 and a classic personal access token with `read:packages`. In your own
 application, use the same ID for the GitHub Packages repository at
 `https://maven.pkg.github.com/guicedee/packages`.
-[View GuicedEE Packages](https://github.com/GuicedEE/Packages/packages)
+[View Guiced Packages](https://github.com/GuicedEE/Packages/packages)
 
 ```
 <dependencyManagement>
